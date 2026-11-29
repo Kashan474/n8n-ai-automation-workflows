@@ -4,6 +4,10 @@ An n8n workflow that triages unread Gmail with an LLM: it labels and archives ma
 
 > Replies are saved as Gmail drafts. Nothing is ever sent automatically.
 
+## Workflow Architecture
+
+![Gmail Triage & Reply Assistant](assets/Gmail-Triage-Reply-Assistant.png)
+
 ## Features
 
 - **AI classification** into High-Priority, Billing, Promotion, Suspicious, or Other (fallback), with an explicit precedence rule and temperature 0.

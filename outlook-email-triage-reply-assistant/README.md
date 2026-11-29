@@ -2,6 +2,9 @@
 
 An n8n workflow that reads unread Outlook emails, classifies them with an LLM, files them into folders, alerts Slack, drafts threaded replies for billing emails (never sent automatically), and logs every decision to an audit table.
 
+## Workflow Architecture
+![Outlook Email Triage Workflow](assets/Outlook-Email-Triage-Workflow.png)
+
 ## How it works
 
 ```
